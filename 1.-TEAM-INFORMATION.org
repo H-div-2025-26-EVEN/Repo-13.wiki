@@ -1,0 +1,109 @@
+# 1. Problem Definition
+
+Need statement:
+
+Small offices, schools, and printing shops often need to fold large numbers of paper sheets manually, which is time-consuming and inconsistent. Manual folding requires effort and may lead to inaccurate folds. Therefore, there is a need for a compact and portable paper folding machine that can automatically fold A4 sheets quickly and accurately with minimal user effort. The system should be simple, affordable, safe to operate, and suitable for small-scale use.
+
+---
+
+# 1.1 Question and answer
+
+### Table 1: Questions and answers
+
+| Sl.No | Questions | Answer | Objective / Function / Constraint |
+|------|-----------|--------|----------------------------------|
+| 1 | Should the machine be automatic or manual? | The machine should be semi-automatic | Objective |
+| 2 | Should the machine be portable? | Yes, it should be compact and portable | Objective |
+| 3 | What type of paper should the machine handle? | A4 sheets with 70–100 GSM thickness | Constraint |
+| 4 | What mechanism should be used for folding? | Roller and folding plate mechanism | Function |
+| 5 | Should the machine automatically feed and align paper? | Yes, it should automatically feed and align paper | Function |
+| 6 | Should the machine include safety features? | Yes, moving parts should be covered and include emergency stop | Function |
+| 7 | Should the machine have indicators? | Yes, status indicators should show machine operation | Function |
+| 8 | What should be the power consumption of the machine? | Less than 150 W | Constraint |
+| 9 | What should be the cost of the machine? | Between ₹3000 and ₹5000 | Constraint |
+
+---
+
+# 1.2 Basic Survey and requirements
+
+### Table 2: Observation from a literature survey
+
+| Sl.No | Observation from Surveys | Requirements |
+|------|---------------------------|-------------|
+| 1 | Manual folding is slow and inconsistent | Machine should fold paper automatically |
+| 2 | Large machines are expensive | System should be compact and low cost |
+| 3 | Folding accuracy is important | Machine should produce consistent folds |
+| 4 | Safety risks from moving rollers | Moving parts must be covered |
+| 5 | Paper handling issues | Machine should align and feed paper properly |
+
+---
+
+# 1.3 Identifying Client's Objectives
+
+Step 1: Prepare a list of design objectives
+
+### Table 3: Objectives identified
+
+| Sl.No | Objectives |
+|------|-------------|
+| 01 | Machine should be semi-automatic |
+| 02 | Machine should be compact and portable |
+| 03 | Machine should fold paper accurately |
+| 04 | Machine should be user-friendly |
+
+---
+
+### Problem definition version 1.1
+
+Design a compact and portable semi-automatic paper folding machine that can accurately fold A4 paper sheets using a roller and folding plate mechanism. The system should provide consistent folds with minimal user effort and ensure easy operation.
+
+---
+
+# 1.4 Identify constraints
+
+Step 1: Prepare a list of design constraints
+
+### Table 4: Identified Constraints
+
+| Sl.No | Constraints |
+|------|-------------|
+| 01 | Machine weight should not exceed 5 kg |
+| 02 | Machine dimensions should be around 1.5 ft × 1 ft × 1.5 ft |
+| 03 | Machine should handle A4 sheets of 70–100 GSM |
+| 04 | Power consumption should be less than 150 W |
+| 05 | Machine should include safety covers for moving parts |
+| 06 | Machine should include an emergency stop feature |
+| 07 | Machine should operate reliably for 3–5 years |
+| 08 | Machine should include an output tray for folded paper |
+| 09 | Cost of the machine should be between ₹3000 and ₹5000 |
+
+---
+
+### Problem definition version 1.2
+
+Design a compact semi-automatic paper folding machine that folds A4 sheets (70–100 GSM) using a roller and folding plate mechanism. The system should automatically feed, align, and fold paper while ensuring safety and consistent folds. The machine should be lightweight, portable, and operate with power consumption below 150 W while maintaining a cost within ₹3000–₹5000.
+
+---
+
+# 1.5 Establish Functions
+
+Step 1: Prepare a list of design functions
+
+### Table 5: Identified Functions
+
+| Sl.No | Functions |
+|------|------------|
+| 01 | Feed paper into the folding mechanism |
+| 02 | Align paper before folding |
+| 03 | Fold paper using roller and folding plate |
+| 04 | Control motor speed for accurate folding |
+| 05 | Indicate machine status to the user |
+| 06 | Collect folded paper in output tray |
+| 07 | Provide safety through covered moving parts |
+| 08 | Stop machine during emergency |
+
+---
+
+### Problem definition version 1.3
+
+Design and develop a compact and portable semi-automatic paper folding machine that can accurately fold A4 paper sheets (70–100 GSM) using a roller and folding plate mechanism. The system should automatically feed, detect, align, and fold paper with minimal user effort while ensuring consistent folds. The machine should include motor speed control, safety features, status indicators, and an output tray. The machine should be lightweight (≤5 kg), compact in size, consume less than 150 W power, cost between ₹3000 and ₹5000, and provide reliable operation for 3–5 years.
