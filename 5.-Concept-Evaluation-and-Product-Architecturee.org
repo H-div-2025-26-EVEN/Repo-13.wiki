@@ -3,7 +3,7 @@
 *  5.1 PUGH CHART
 
 | Design Objectives     | Weights | Manual Folding Board | Belt Driven Folder | Roller Based Folder | Motorized Reciprocating Tray Folder (Selected) |
-| --------------------- | ------- | -------------------- | ------------------ | ------------------- | ---------------------------------------------- |
+
 | Safety                | 8       | Datum                | +                  | +                   | ++                                             |
 | Ease of Use           | 9       | Datum                | +                  | +                   | ++                                             |
 | Portability           | 5       | Datum                | 0                  | -                   | +                                              |
@@ -79,7 +79,6 @@ The Foldomatic machine consists of four major subsystems:
 * 5.7.1 Paper Input System
 
 | Paper Input System | Reciprocating Tray System | Folding Mechanism | ESP32 Control System |
-| ------------------ | ------------------------- | ----------------- | -------------------- |
 | Spatial            | ✅                         | ✅                 |                      |
 | Data               |                           |                   | ✅                    |
 | Material           | ✅                         | ✅                 |                      |
@@ -89,7 +88,6 @@ The Foldomatic machine consists of four major subsystems:
 *  5.7.2 Reciprocating Tray System
 
 | Reciprocating Tray System | Folding Mechanism | Motor Drive System | ESP32 Control System |
-| ------------------------- | ----------------- | ------------------ | -------------------- |
 | Spatial                   | ✅                 | ✅                  |                      |
 | Data                      |                   |                    | ✅                    |
 | Material                  | ✅                 | ✅                  |                      |
@@ -99,7 +97,6 @@ The Foldomatic machine consists of four major subsystems:
  5.7.3 Folding Mechanism
 
 | Folding Mechanism | Output Collection System | Motor Drive System |
-| ----------------- | ------------------------ | ------------------ |
 | Spatial           | ✅                        |                    |
 | Data              |                          |                    |
 | Material          | ✅                        | ✅                  |
