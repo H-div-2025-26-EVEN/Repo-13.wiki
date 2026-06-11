@@ -18,7 +18,7 @@
 * 5.2 JUSTIFICATIONS FOR SCORE GIVEN
 
 | Design No. | Objective             | Score Allocated | Justification                                                   |
-| ---------- | --------------------- | --------------- | --------------------------------------------------------------- |
+
 | 1          | Safety                | 0               | Datum reference design                                          |
 | 1          | Ease of Use           | 0               | Datum reference design                                          |
 | 1          | Portability           | 0               | Datum reference design                                          |
@@ -66,14 +66,11 @@ The Foldomatic machine consists of four major subsystems:
 * 5.6 SUBSYSTEM LIST
 
 | Sl. No. | Subsystem                 |
-| ------- | ------------------------- |
-| 1       | Paper Input System        |
-| 2       | Reciprocating Tray System |
-| 3       | Folding Plate Mechanism   |
-| 4       | Motor Drive System        |
-| 5       | ESP32 Control System      |
-| 6       | Power Supply System       |
-| 7       | Output Collection System  |
+| 1       | Reciprocating Tray System |
+| 2       | Folding Plate Mechanism   |
+| 3       | Motor Drive System        |
+| 4       | ESP32 Control System      |
+| 5       | Power Supply System       |
 
 ---
 
