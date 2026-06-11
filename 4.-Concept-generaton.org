@@ -1,0 +1,134 @@
+
+## 4.1 Establishing Functions
+
+| Team 13 | Functions from User Perspective  | Functions from Designer Perspective            |
+| ------- | -------------------------------- | ---------------------------------------------- |
+| 1       | Placing the paper sheet          | Intake of paper sheet                          |
+| 2       | Selecting the required fold type | Manual input of folding mode                   |
+| 3       | Starting the machine             | Activation of motor and transmission mechanism |
+| 4       | Obtaining a folded paper         | Folding of paper along predefined fold lines   |
+| 5       | Collecting folded paper          | Delivery of folded output                      |
+
+---
+
+## 4.2 Function Tree
+
+The Foldomatic machine performs the following sequence of functions:
+
+```text
+Foldomatic Machine
+│
+├── Intake of paper sheet
+│   ├── Position paper
+│   └── Hold paper in place
+│
+├── Selection of fold type
+│   ├── Single fold
+│   └── Double fold
+│
+├── Power transmission
+│   ├── Motor rotation
+│   └── Roller movement
+│
+├── Folding operation
+│   ├── First fold
+│   └── Second fold (optional)
+│
+└── Output
+    ├── Release folded paper
+    └── Collect finished paper
+```
+
+### Function Tree Diagram
+
+*[Insert Function Tree Image Here]*
+
+---
+
+## 4.3 Morphological Chart
+
+| Serial No. | Sub Functions         | Means 1        | Means 2         | Means 3            | Means 4                 |
+| ---------- | --------------------- | -------------- | --------------- | ------------------ | ----------------------- |
+| 1          | Intake of paper sheet | Manual feeding | Guide tray      | Roller feeding     | Adjustable paper holder |
+| 2          | Holding paper         | Side guides    | Clamp mechanism | Friction rollers   | Fixed channel           |
+| 3          | Fold selection        | Manual switch  | Push button     | Rotary selector    | Mobile control          |
+| 4          | Power source          | Battery        | DC adapter      | USB power          | Power bank              |
+| 5          | Power transmission    | Spur gears     | Belt drive      | Roller drive       | Linkage mechanism       |
+| 6          | Folding mechanism     | Folding plate  | Folding arm     | Dual rollers       | Guide flap              |
+| 7          | Output collection     | Output tray    | Collection rack | Receiving platform | Storage compartment     |
+
+### Morphological Chart Illustration
+
+*[Insert Morphological Chart Image Here]*
+
+---
+
+## 4.4 Generated Concepts
+
+| Sub Functions         | Concept 1     | Concept 2       | Concept 3        | Concept 4           |
+| --------------------- | ------------- | --------------- | ---------------- | ------------------- |
+| Intake of paper sheet | Manual feed   | Guide tray      | Roller feed      | Roller feed         |
+| Holding paper         | Side guides   | Clamp system    | Friction rollers | Side guides         |
+| Fold selection        | Manual switch | Push button     | Rotary selector  | Push button         |
+| Power source          | Battery       | Adapter         | Adapter          | Adapter             |
+| Power transmission    | Gear drive    | Belt drive      | Roller drive     | Roller drive        |
+| Folding mechanism     | Folding plate | Folding arm     | Dual rollers     | Dual rollers        |
+| Output collection     | Output tray   | Collection rack | Output tray      | Storage compartment |
+
+### Concept Sketches
+
+#### Concept 1
+
+*[Insert Concept 1 Image Here]*
+
+#### Concept 2
+
+*[Insert Concept 2 Image Here]*
+
+#### Concept 3
+
+*[Insert Concept 3 Image Here]*
+
+#### Concept 4
+
+*[Insert Concept 4 Image Here]*
+
+---
+
+## Alternate Designs
+
+### Design A
+
+**Description:** Manual paper feeding with gear-driven folding plate mechanism suitable for single-fold operation.
+
+*[Insert Design A Image Here]*
+
+---
+
+### Design B
+
+**Description:** Roller-based paper feeding and folding system capable of performing up to two folds automatically.
+
+*[Insert Design B Image Here]*
+
+---
+
+### Design C
+
+**Description:** Compact Foldomatic design with dual rollers and guide channels for improved folding accuracy.
+
+*[Insert Design C Image Here]*
+
+---
+
+## Selected Concept
+
+After evaluating all generated concepts based on simplicity, ease of fabrication, cost, reliability, and folding accuracy, **Concept 4** was selected for further development. The selected design uses:
+
+* Roller-based paper feeding
+* Push-button fold selection
+* DC motor with adapter supply
+* Dual-roller folding mechanism
+* Output collection tray
+
+This concept provides a good balance between performance, cost, and ease of implementation while achieving up to two paper folds efficiently.
