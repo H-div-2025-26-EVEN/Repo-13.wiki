@@ -21,6 +21,7 @@
 ---
 
  *4.2 Function Tree*
+<img width="1183" height="1329" alt="ChatGPT Image Jun 12, 2026, 12_45_53 AM" src="https://github.com/user-attachments/assets/78d4f7c4-c182-45a7-8193-b0c24594a485" />
 
 The Foldomatic machine performs the following sequence of functions:
 
