@@ -57,11 +57,6 @@ Foldomatic Machine
 | 6          | Folding mechanism     | Folding plate  | Folding arm     | Dual rollers       | Guide flap              |
 | 7          | Output collection     | Output tray    | Collection rack | Receiving platform | Storage compartment     |
 
-### Morphological Chart Illustration
-
-*[Insert Morphological Chart Image Here]*
-
----
 
 ## 4.4 Generated Concepts
 
@@ -95,40 +90,3 @@ Foldomatic Machine
 
 ---
 
-## Alternate Designs
-
-### Design A
-
-**Description:** Manual paper feeding with gear-driven folding plate mechanism suitable for single-fold operation.
-
-*[Insert Design A Image Here]*
-
----
-
-### Design B
-
-**Description:** Roller-based paper feeding and folding system capable of performing up to two folds automatically.
-
-*[Insert Design B Image Here]*
-
----
-
-### Design C
-
-**Description:** Compact Foldomatic design with dual rollers and guide channels for improved folding accuracy.
-
-*[Insert Design C Image Here]*
-
----
-
-## Selected Concept
-
-After evaluating all generated concepts based on simplicity, ease of fabrication, cost, reliability, and folding accuracy, **Concept 4** was selected for further development. The selected design uses:
-
-* Roller-based paper feeding
-* Push-button fold selection
-* DC motor with adapter supply
-* Dual-roller folding mechanism
-* Output collection tray
-
-This concept provides a good balance between performance, cost, and ease of implementation while achieving up to two paper folds efficiently.
