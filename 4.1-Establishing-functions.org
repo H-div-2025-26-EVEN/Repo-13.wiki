@@ -15,7 +15,7 @@
 
 ---
 
-*5.2 JUSTIFICATIONS FOR SCORE GIVEN*
+* 5.2 JUSTIFICATIONS FOR SCORE GIVEN
 
 | Design No. | Objective             | Score Allocated | Justification                                                   |
 | ---------- | --------------------- | --------------- | --------------------------------------------------------------- |
