@@ -22,16 +22,7 @@
 
  *4.2 Function Tree*
 [[<img width="1183" height="1329" alt="image" src="https://github.com/user-attachments/assets/63dcef4d-b9eb-4cac-89f8-248d484b61e3" />]]
-The Foldomatic machine performs the following sequence of functions:
 
-```text
-Foldomatic Machine
-
-### Function Tree Diagram
-
-*[Insert Function Tree Image Here]*
-
----
 
  *4.3 Morphological Chart*
 
@@ -60,5 +51,8 @@ Foldomatic Machine
 
 
 
-*[Insert Concept 1 Sketch Here]*
+*[[Insert Concept 1 Sk
+<img width="1600" height="717" alt="a309871b-0997-46b5-93f3-b35611a45270" src="https://github.com/user-attachments/assets/ec6edf4f-34f7-4962-a41c-a8614f761687" />
+etch Here]]*
+[[<img width="1600" height="717" alt="b95a9e5f-6f82-4444-8a19-f2626ddf6173" src="https://github.com/user-attachments/assets/a8307984-55a8-425a-81bc-9aea735b71c6" />]]
 
