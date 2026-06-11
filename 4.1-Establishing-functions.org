@@ -1,6 +1,6 @@
 # 5. Concept Evaluation and Product Architecture
 
-*  5.1 PUGH CHART*
+*  5.1 PUGH CHART
 
 | Design Objectives     | Weights | Manual Folding Board | Belt Driven Folder | Roller Based Folder | Motorized Reciprocating Tray Folder (Selected) |
 | --------------------- | ------- | -------------------- | ------------------ | ------------------- | ---------------------------------------------- |
