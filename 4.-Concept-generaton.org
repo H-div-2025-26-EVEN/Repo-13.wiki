@@ -2,14 +2,13 @@
 
 ## Contents
 
-* [4.1 Establishing Functions](#41-establishing-functions)
-* [4.2 Function Tree](#42-function-tree)
-* [4.3 Morphological Chart](#43-morphological-chart)
-* [4.4 Generated Concepts](#44-generated-concepts)
-
+* [4.1 Establishing Functions]
+* [4.2 Function Tree]
+* [4.3 Morphological Chart]
+* [4.4 Generated Concepts]
 ---
 
-## 4.1 Establishing Functions
+ *4.1 Establishing Functions*
 
 | Team 13 | Functions from User Perspective  | Functions from Designer Perspective            |
 | ------- | -------------------------------- | ---------------------------------------------- |
@@ -21,7 +20,7 @@
 
 ---
 
-## 4.2 Function Tree
+## *4.2 Function Tree*
 
 The Foldomatic machine performs the following sequence of functions:
 
@@ -34,7 +33,7 @@ Foldomatic Machine
 
 ---
 
-## 4.3 Morphological Chart
+## *4.3 Morphological Chart*
 
 | Serial No. | Sub Functions         | Means 1        | Means 2         | Means 3            | Means 4                 |
 | ---------- | --------------------- | -------------- | --------------- | ------------------ | ----------------------- |
@@ -46,13 +45,8 @@ Foldomatic Machine
 | 6          | Folding mechanism     | Folding plate  | Folding arm     | Dual rollers       | Guide flap              |
 | 7          | Output collection     | Output tray    | Collection rack | Receiving platform | Storage compartment     |
 
-### Morphological Chart Illustration
 
-*[Insert Morphological Chart Image Here]*
-
----
-
-## 4.4 Generated Concepts
+## *4.4 Generated Concepts*
 
 | Sub Functions         | Concept 1     | Concept 2       | Concept 3        | Concept 4           |
 | --------------------- | ------------- | --------------- | ---------------- | ------------------- |
