@@ -20,7 +20,7 @@
 
 ---
 
-## *4.2 Function Tree*
+ *4.2 Function Tree*
 
 The Foldomatic machine performs the following sequence of functions:
 
@@ -33,7 +33,7 @@ Foldomatic Machine
 
 ---
 
-## *4.3 Morphological Chart*
+ *4.3 Morphological Chart*
 
 | Serial No. | Sub Functions         | Means 1        | Means 2         | Means 3            | Means 4                 |
 | ---------- | --------------------- | -------------- | --------------- | ------------------ | ----------------------- |
@@ -46,7 +46,7 @@ Foldomatic Machine
 | 7          | Output collection     | Output tray    | Collection rack | Receiving platform | Storage compartment     |
 
 
-## *4.4 Generated Concepts*
+ *4.4 Generated Concepts*
 
 | Sub Functions         | Concept 1     | Concept 2       | Concept 3        | Concept 4           |
 | --------------------- | ------------- | --------------- | ---------------- | ------------------- |
@@ -58,7 +58,7 @@ Foldomatic Machine
 | Folding mechanism     | Folding plate | Folding arm     | Dual rollers     | Dual rollers        |
 | Output collection     | Output tray   | Collection rack | Output tray      | Storage compartment |
 
-### Concept 1
+
 
 *[Insert Concept 1 Sketch Here]*
 
