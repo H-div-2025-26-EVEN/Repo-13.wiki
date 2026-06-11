@@ -1,3 +1,13 @@
+# 4. Concept Generation
+
+## Contents
+
+* [4.1 Establishing Functions](#41-establishing-functions)
+* [4.2 Function Tree](#42-function-tree)
+* [4.3 Morphological Chart](#43-morphological-chart)
+* [4.4 Generated Concepts](#44-generated-concepts)
+
+---
 
 ## 4.1 Establishing Functions
 
@@ -17,27 +27,6 @@ The Foldomatic machine performs the following sequence of functions:
 
 ```text
 Foldomatic Machine
-│
-├── Intake of paper sheet
-│   ├── Position paper
-│   └── Hold paper in place
-│
-├── Selection of fold type
-│   ├── Single fold
-│   └── Double fold
-│
-├── Power transmission
-│   ├── Motor rotation
-│   └── Roller movement
-│
-├── Folding operation
-│   ├── First fold
-│   └── Second fold (optional)
-│
-└── Output
-    ├── Release folded paper
-    └── Collect finished paper
-```
 
 ### Function Tree Diagram
 
@@ -57,6 +46,11 @@ Foldomatic Machine
 | 6          | Folding mechanism     | Folding plate  | Folding arm     | Dual rollers       | Guide flap              |
 | 7          | Output collection     | Output tray    | Collection rack | Receiving platform | Storage compartment     |
 
+### Morphological Chart Illustration
+
+*[Insert Morphological Chart Image Here]*
+
+---
 
 ## 4.4 Generated Concepts
 
@@ -69,4 +63,8 @@ Foldomatic Machine
 | Power transmission    | Gear drive    | Belt drive      | Roller drive     | Roller drive        |
 | Folding mechanism     | Folding plate | Folding arm     | Dual rollers     | Dual rollers        |
 | Output collection     | Output tray   | Collection rack | Output tray      | Storage compartment |
+
+### Concept 1
+
+*[Insert Concept 1 Sketch Here]*
 
