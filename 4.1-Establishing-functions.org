@@ -1,0 +1,157 @@
+# 5. Concept Evaluation and Product Architecture
+
+## 5.1 PUGH CHART
+
+| Design Objectives     | Weights | Manual Folding Board | Belt Driven Folder | Roller Based Folder | Motorized Reciprocating Tray Folder (Selected) |
+| --------------------- | ------- | -------------------- | ------------------ | ------------------- | ---------------------------------------------- |
+| Safety                | 8       | Datum                | +                  | +                   | ++                                             |
+| Ease of Use           | 9       | Datum                | +                  | +                   | ++                                             |
+| Portability           | 5       | Datum                | 0                  | -                   | +                                              |
+| Use of Standard Parts | 5       | Datum                | +                  | +                   | ++                                             |
+| Cost                  | 9       | Datum                | -                  | -                   | +                                              |
+| Score (+)             |         | 0                    | 22                 | 22                  | 53                                             |
+| Score (-)             |         | 0                    | -9                 | -5                  | 0                                              |
+| Total                 |         | 0                    | 13                 | 17                  | 53                                             |
+
+---
+
+## 5.2 JUSTIFICATIONS FOR SCORE GIVEN
+
+| Design No. | Objective             | Score Allocated | Justification                                                   |
+| ---------- | --------------------- | --------------- | --------------------------------------------------------------- |
+| 1          | Safety                | 0               | Datum reference design                                          |
+| 1          | Ease of Use           | 0               | Datum reference design                                          |
+| 1          | Portability           | 0               | Datum reference design                                          |
+| 1          | Use of Standard Parts | 0               | Datum reference design                                          |
+| 1          | Cost                  | 0               | Datum reference design                                          |
+| 2          | Safety                | 8               | Enclosed belt reduces direct contact with moving parts          |
+| 2          | Ease of Use           | 9               | Folding process is automated                                    |
+| 2          | Use of Standard Parts | 5               | Uses commonly available belts and motors                        |
+| 2          | Cost                  | -9              | Additional belt mechanism increases cost                        |
+| 3          | Safety                | 8               | Rollers provide controlled folding action                       |
+| 3          | Ease of Use           | 9               | Continuous feeding and folding operation                        |
+| 3          | Portability           | -5              | Larger frame required for roller arrangement                    |
+| 3          | Use of Standard Parts | 5               | Standard rollers and motors are used                            |
+| 4          | Safety                | 16              | Low-speed operation and simple mechanism improve safety         |
+| 4          | Ease of Use           | 18              | User only inserts paper and initiates operation                 |
+| 4          | Portability           | 5               | Compact structure using two DC motors                           |
+| 4          | Use of Standard Parts | 10              | Uses readily available motors, ESP32, and mechanical components |
+| 4          | Cost                  | 9               | Lower fabrication cost compared to other automated concepts     |
+
+---
+
+## 5.3 SELECTED DESIGN
+
+After evaluating all generated concepts using the Pugh Chart, the **Motorized Reciprocating Tray Folding Mechanism** was selected for prototype development.
+
+### Reasons for Selection
+
+* Simple construction and assembly
+* Uses standard and easily available components
+* Low manufacturing cost
+* Safe operation
+* Compact and portable design
+* Capable of performing up to two folds efficiently
+* Easy integration with ESP32 control system
+
+### Selected Design Image
+
+*[Insert Selected Design Image Here]*
+
+---
+
+## 5.4 PRODUCT ARCHITECTURE
+
+The Foldomatic machine consists of four major subsystems:
+
+1. Paper Input System
+2. Motion Generation System
+3. Folding Mechanism
+4. Control and Power System
+
+### Product Architecture Diagram
+
+*[Insert Product Architecture Diagram Here]*
+
+---
+
+## 5.5 FUNCTION CLUSTERING
+
+| Cluster                | Functions                                |
+| ---------------------- | ---------------------------------------- |
+| Paper Handling Cluster | Paper positioning and holding            |
+| Motion Cluster         | Forward and backward tray movement       |
+| Folding Cluster        | Generation of paper folds                |
+| Control Cluster        | ESP32 based motor control                |
+| Power Cluster          | Supplying power to motors and controller |
+
+### Function Clustering Diagram
+
+*[Insert Function Clustering Diagram Here]*
+
+---
+
+## 5.6 SUBSYSTEM LIST
+
+| Sl. No. | Subsystem                 |
+| ------- | ------------------------- |
+| 1       | Paper Input System        |
+| 2       | Reciprocating Tray System |
+| 3       | Folding Plate Mechanism   |
+| 4       | Motor Drive System        |
+| 5       | ESP32 Control System      |
+| 6       | Power Supply System       |
+| 7       | Output Collection System  |
+
+---
+
+## 5.7 INTERACTION BETWEEN SUBSYSTEMS
+
+### 5.7.1 Paper Input System
+
+| Paper Input System | Reciprocating Tray System | Folding Mechanism | ESP32 Control System |
+| ------------------ | ------------------------- | ----------------- | -------------------- |
+| Spatial            | ✅                         | ✅                 |                      |
+| Data               |                           |                   | ✅                    |
+| Material           | ✅                         | ✅                 |                      |
+
+---
+
+### 5.7.2 Reciprocating Tray System
+
+| Reciprocating Tray System | Folding Mechanism | Motor Drive System | ESP32 Control System |
+| ------------------------- | ----------------- | ------------------ | -------------------- |
+| Spatial                   | ✅                 | ✅                  |                      |
+| Data                      |                   |                    | ✅                    |
+| Material                  | ✅                 | ✅                  |                      |
+
+---
+
+### 5.7.3 Folding Mechanism
+
+| Folding Mechanism | Output Collection System | Motor Drive System |
+| ----------------- | ------------------------ | ------------------ |
+| Spatial           | ✅                        |                    |
+| Data              |                          |                    |
+| Material          | ✅                        | ✅                  |
+
+---
+
+## System Overview
+
+Working Principle:
+
+1. The user places the paper on the tray.
+2. The ESP32 activates the two DC motors.
+3. The tray performs a reciprocating (to-and-fro) motion.
+4. The paper interacts with the fixed folding plate.
+5. One or two folds are created depending on the selected mode.
+6. The folded paper is collected at the output section.
+
+### Prototype Images
+
+*[Insert Prototype Image 1 Here]*
+
+*[Insert Prototype Image 2 Here]*
+
+*[Insert Prototype Image 3 Here]*
