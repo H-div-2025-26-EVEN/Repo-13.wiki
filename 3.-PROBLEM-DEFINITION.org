@@ -42,7 +42,7 @@ Small offices, schools, and printing shops often need to fold large numbers of p
 
 Step 1: Prepare a list of design objectives
 
-### Table 3: Objectives identified
+##Table 3: Objectives identified
 
 | Sl.No | Objectives |
 |------|-------------|
