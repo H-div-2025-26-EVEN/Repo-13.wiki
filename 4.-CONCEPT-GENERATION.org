@@ -21,8 +21,7 @@
 ---
 
  *4.2 Function Tree*
-<img width="1183" height="1329" alt="image" src="https://github.com/user-attachments/assets/fa010a96-ac4e-4eb0-9422-1bd64fd75e94" />
-
+[[<img width="1183" height="1329" alt="image" src="https://github.com/user-attachments/assets/63dcef4d-b9eb-4cac-89f8-248d484b61e3" />]]
 The Foldomatic machine performs the following sequence of functions:
 
 ```text
