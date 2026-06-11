@@ -44,9 +44,8 @@
 
 After evaluating all generated concepts using the Pugh Chart, the **Motorized Reciprocating Tray Folding Mechanism** was selected for prototype development.
 
-d Design Image Here]*
 
----
+[[<img width="1600" height="717" alt="b95a9e5f-6f82-4444-8a19-f2626ddf6173" src="https://github.com/user-attachments/assets/cdc04de0-be50-4b75-9e14-42c95deedca6" />]]
 
 * 5.4 PRODUCT ARCHITECTURE
 
@@ -59,7 +58,7 @@ The Foldomatic machine consists of four major subsystems:
 
 * 5.5 FUNCTION CLUSTERING
 
-*[Insert Function Clustering Diagram Here]*
+[[<img width="1183" height="1329" alt="82747ad2-8c9a-4f99-90d9-4fe0b5127c6d" src="https://github.com/user-attachments/assets/bf09b2b5-76a8-45cd-a1f9-af82b718cb2d" />]]
 
 ---
 
